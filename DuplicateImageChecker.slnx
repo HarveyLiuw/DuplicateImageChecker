@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="DuplicateImageChecker/DuplicateImageChecker.vcxproj" Id="dfdf2fc9-9be5-4c7b-9166-de2c96ceb160" />
+</Solution>
